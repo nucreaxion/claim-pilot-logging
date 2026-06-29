@@ -35,8 +35,8 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/INSURANCE-AGENTS-PLATFORM/claim-pilot-logging.git"
-Issues = "https://github.com/INSURANCE-AGENTS-PLATFORM/claim-pilot-logging/issues"
+Repository = "https://github.com/nucreaxion/claim-pilot-logging.git"
+Issues = "https://github.com/nucreaxion/claim-pilot-logging/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/claim_pilot_logging"]
